@@ -1,0 +1,7 @@
+Algorithm,Test Accuracy (%),CV Accuracy (%),F1-Score (%),Precision (%),Recall (%)
+Random Forest,99.55,99.72,99.55,99.57,99.55
+SVM (RBF),99.32,98.12,99.32,99.35,99.32
+Naive Bayes,99.09,98.69,99.1,99.19,99.09
+Decision Tree,97.95,98.64,97.94,98.06,97.95
+Logistic Regression,97.95,96.59,97.95,98.04,97.95
+KNN,85.23,85.28,84.84,87.87,85.23
